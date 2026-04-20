@@ -56,7 +56,7 @@ git clone https://github.com/<repo>/occam && cd occam
 
 ```bash
 ./uninstall.sh
-npx skills remove occam oc-terse oc-commit oc-review oc-discipline oc-help -a claude-code
+npx skills remove occam oc-audit oc-commit oc-review oc-discipline oc-help -a claude-code
 ```
 
 ## 工作原理 —— 缓存心智模型
@@ -126,7 +126,7 @@ export OCCAM_DEFAULT_MODE=full       # 环境变量，优先级最高
 
 ```
 occam/
-├── skills/              # 6 个 skill：occam、terse、commit、review、discipline、help
+├── skills/              # 6 个 skill：occam（terse 主 skill）、audit、commit、review、discipline、help
 ├── rules/               # 代理行为规则（source-of-truth）
 ├── hooks/               # Claude Code hooks：SessionStart、UserPromptSubmit、statusline
 ├── .cursor/             # Cursor：规则 + hooks

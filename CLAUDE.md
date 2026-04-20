@@ -13,8 +13,8 @@ Occam = full-stack cost optimizer for Claude Code. Three layers:
 
 | File | What it controls |
 |------|-----------------|
-| `skills/occam/SKILL.md` | Audit skill: session decision, config audit, MCP cleanup, CLAUDE.md health |
-| `skills/terse/SKILL.md` | Terse output mode: intensity levels, rules, auto-clarity, persistence |
+| `skills/occam/SKILL.md` | Terse output mode (main skill): intensity levels, rules, auto-clarity, persistence |
+| `skills/audit/SKILL.md` | Audit skill: session decision, config audit, MCP cleanup, CLAUDE.md health |
 | `skills/commit/SKILL.md` | Terse commit messages: Conventional Commits, ≤50 char subject |
 | `skills/review/SKILL.md` | Terse code review: one-line comments with severity + fix (incl. `scope:`) |
 | `skills/discipline/SKILL.md` | Coding behavior reference: 4 Karpathy-derived principles + before/after examples |

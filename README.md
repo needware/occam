@@ -59,7 +59,7 @@ What Layer 2 adds on top of Layer 1:
 
 ```bash
 ./uninstall.sh                                 # interactive — removes hooks + rules
-npx skills remove occam oc-terse oc-commit oc-review oc-discipline oc-help -a claude-code
+npx skills remove occam oc-audit oc-commit oc-review oc-discipline oc-help -a claude-code
 # swap -a claude-code for -a cursor to remove from Cursor
 ```
 
@@ -210,7 +210,7 @@ Run `/oc audit` to get personalized recommendations and auto-apply.
 
 ```
 occam/
-├── skills/              # 6 skills: occam (audit), terse, commit, review, discipline, help
+├── skills/              # 6 skills: occam (terse), audit, commit, review, discipline, help
 ├── rules/               # Source-of-truth agent behavior rules
 ├── hooks/               # Claude Code hooks (JS): SessionStart, UserPromptSubmit, statusline
 ├── .cursor/             # Cursor: rule (auto-apply) + hooks
