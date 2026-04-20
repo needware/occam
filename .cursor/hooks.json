@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": ".cursor/hooks/occam-session-start.sh"
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": ".cursor/hooks/occam-read-tracker.sh",
+        "matcher": "Read"
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": ".cursor/hooks/occam-response-tracker.sh"
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": ".cursor/hooks/occam-prompt-guard.sh"
+      }
+    ]
+  }
+}
